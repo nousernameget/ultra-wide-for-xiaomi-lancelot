@@ -1,0 +1,6 @@
+id=redmi9_wide_all_apps
+name=Redmi 9 Wide Camera for All Apps
+version=1.0
+versionCode=1
+author=Codex
+description=Expose auxiliary cameras by removing LineageOS package allow and deny lists (lancelot, LOS 23.2)

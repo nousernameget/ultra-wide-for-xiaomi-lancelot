@@ -1,0 +1,6 @@
+id=redmi9_stock_miui_aux
+name=Redmi 9 Stock MIUI AUX Camera Unlock
+version=1.0
+versionCode=1
+author=Codex
+description=Expose auxiliary cameras by removing camera package filters (Redmi 9 stock MIUI)
