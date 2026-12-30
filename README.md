@@ -5,8 +5,8 @@ including the 8 MP ultrawide camera, to third-party apps.
 
 ## Downloads
 
-- `Redmi9_LOS23.2_Ultrawide_AllApps.zip` — LineageOS 23.2.
-- `Redmi9_StockMIUI_Ultrawide_AllApps.zip` — stock MIUI.
+- [LineageOS 23.2 ZIP](https://raw.githubusercontent.com/nousernameget/ultra-wide-for-xiaomi-lancelot/main/dist/Redmi9_LOS23.2_Ultrawide_AllApps.zip)
+- [Stock MIUI ZIP](https://raw.githubusercontent.com/nousernameget/ultra-wide-for-xiaomi-lancelot/main/dist/Redmi9_StockMIUI_Ultrawide_AllApps.zip)
 
 Install the matching ZIP in Magisk under **Modules → Install from storage**,
 then reboot. Remove or disable the module in Magisk and reboot to roll back.
@@ -27,3 +27,4 @@ and HAL behavior, so the stock module may not work on every firmware revision.
 - `lineage/` — LineageOS 23.2 Magisk module source.
 - `stock-miui/` — stock MIUI Magisk module source.
 - `dist/` — installable ZIPs.
+
